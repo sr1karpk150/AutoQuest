@@ -79,8 +79,9 @@ sections.innerHTML = featureGroups.map(group => `
     </div>
     <div class="feature-card-grid">${group.items.map(([title, description, check, icon]) => `
       <article class="detail-card" data-search="${[title, description, check, group.title].join(' ').toLowerCase()}">
-        <div class="detail-icon"><img src="assets/icons/${icon}.svg" alt="" loading="lazy"></div>
-        <div class="detail-copy"><h3>${title}</h3><p>${description}</p><div class="detail-check"><strong>At the dealer</strong><span>${check}</span></div></div>
+        <div class="feature-diagram"><img src="assets/diagrams/${icon}.svg" alt="Diagram explaining ${title.toLowerCase()}" loading="lazy"></div>
+        <div class="detail-content"><div class="detail-icon"><img src="assets/icons/${icon}.svg" alt="" loading="lazy"></div>
+        <div class="detail-copy"><h3>${title}</h3><p>${description}</p><div class="detail-check"><strong>At the dealer</strong><span>${check}</span></div></div></div>
       </article>`).join('')}</div>
   </section>`).join('');
 
