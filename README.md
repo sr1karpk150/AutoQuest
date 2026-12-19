@@ -1,1 +1,19 @@
 # AutoQuest
+
+A responsive, single-page buying guide for comparing premium hybrid AWD SUVs.
+
+## View locally
+
+Open `index.html` in a browser, or serve this folder with any static web server. No build step is required.
+
+## What is included
+
+- Three-vehicle shortlist and trim priorities
+- Photo-led guide to the features to inspect in person
+- Editable fuel and purchase-cost estimator
+- Dealer checklist saved in the current browser
+- Print-friendly layout
+
+The vehicle figures are planning estimates from an earlier personal guide. They are not live prices or verified specifications. Confirm each trim, package, EPA rating and out-the-door quote before buying. The car and feature imagery is AI-generated and illustrative, not a depiction of a specific model.
+
+Hero and feature imagery was generated for this project, then converted to optimized WebP assets. The site uses no external JavaScript packages; Google Fonts is the only optional network resource.
