@@ -70,6 +70,16 @@ const featureGroups = [
 
 const sections = document.getElementById('feature-sections');
 const totalFeatures = featureGroups.reduce((sum, group) => sum + group.items.length, 0);
+const featureVehicles = [
+  { name: 'Toyota RAV4 Hybrid', source: featureSources.toyota },
+  { name: 'Hyundai Tucson Hybrid', source: featureSources.hyundai },
+  { name: 'Kia Sportage Hybrid', source: featureSources.kia }
+];
+const availabilityLabels = { yes: 'Included', package: 'Package', verify: 'Check VIN', different: 'Related', unlisted: 'Not listed' };
+function renderAvailability(icon) {
+  return `<div class="feature-availability"><h4>2026 U.S. hybrid trim availability</h4><div class="availability-list">${featureAvailability[icon].map((item, index) => `
+    <div class="availability-row"><div class="availability-row-head"><a href="${featureVehicles[index].source}" target="_blank" rel="noopener noreferrer" aria-label="${featureVehicles[index].name} manufacturer specifications (opens in new tab)">${featureVehicles[index].name}<span aria-hidden="true"> ↗</span></a><span class="availability-badge availability-${item.kind}">${availabilityLabels[item.kind]}</span></div><p>${item.text}</p></div>`).join('')}</div></div>`;
+}
 sections.innerHTML = featureGroups.map(group => `
   <section class="feature-category" id="${group.id}" data-category="${group.id}">
     <div class="category-banner">
@@ -78,10 +88,10 @@ sections.innerHTML = featureGroups.map(group => `
       <div class="category-banner-copy"><span class="eyebrow light">${group.eyebrow}</span><h2>${group.title}</h2><p>${group.intro}</p></div>
     </div>
     <div class="feature-card-grid">${group.items.map(([title, description, check, icon]) => `
-      <article class="detail-card" data-search="${[title, description, check, group.title].join(' ').toLowerCase()}">
+      <article class="detail-card" data-search="${[title, description, check, group.title, ...featureAvailability[icon].map(item => item.text)].join(' ').toLowerCase()}">
         <div class="feature-diagram"><img src="assets/diagrams/${icon}.svg" alt="Diagram explaining ${title.toLowerCase()}" loading="lazy"></div>
         <div class="detail-content"><div class="detail-icon"><img src="assets/icons/${icon}.svg" alt="" loading="lazy"></div>
-        <div class="detail-copy"><h3>${title}</h3><p>${description}</p><div class="detail-check"><strong>At the dealer</strong><span>${check}</span></div></div></div>
+        <div class="detail-copy"><h3>${title}</h3><p>${description}</p><div class="detail-check"><strong>At the dealer</strong><span>${check}</span></div>${renderAvailability(icon)}</div></div>
       </article>`).join('')}</div>
   </section>`).join('');
 
