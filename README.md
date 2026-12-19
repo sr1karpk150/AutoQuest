@@ -2,6 +2,17 @@
 
 A responsive, single-page buying guide for comparing premium hybrid AWD SUVs.
 
+## Open the website with GitHub Pages
+
+GitHub Pages must be enabled by someone with repository admin access:
+
+1. Open [AutoQuest Pages settings](https://github.com/sr1karpk150/AutoQuest/settings/pages).
+2. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
+3. Select branch **main** and folder **/(root)**, then click **Save**.
+4. Once GitHub shows the site as published, [open the AutoQuest website](https://sr1karpk150.github.io/AutoQuest/) or go directly to the [Features guide](https://sr1karpk150.github.io/AutoQuest/features.html).
+
+The repository already has `index.html` at its root, so no build command is needed. Later pushes to `main` will update the site.
+
 ## View locally
 
 Open `index.html` in a browser, or serve this folder with any static web server. No build step is required.
