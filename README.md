@@ -10,7 +10,7 @@ Open `index.html` in a browser, or serve this folder with any static web server.
 
 - Three-vehicle shortlist and trim priorities
 - Photo-led guide to the features to inspect in person
-- A separate `features.html` field guide explaining 38 comfort, technology, driving and convenience features
+- A separate `features.html` field guide explaining 39 comfort, technology, driving and convenience features
 - Editable fuel and purchase-cost estimator
 - Dealer checklist saved in the current browser
 - Print-friendly layout

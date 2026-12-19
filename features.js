@@ -13,7 +13,8 @@ const featureGroups = [
       ['Dual-zone automatic climate control', 'Driver and front passenger can choose different temperature settings while the system adjusts fan speed automatically.', 'Set both sides differently and see how easily controls respond.', 'thermometer'],
       ['Wireless Apple CarPlay and Android Auto', 'Connects a compatible phone to the vehicle display without a USB cable for maps, calls and media.', 'Pair the phone you actually use and check reconnect speed.', 'smartphone'],
       ['Adaptive cruise control with stop-and-go', 'Adjusts speed to maintain a following gap and can slow for traffic, sometimes down to a stop. Restart behavior varies.', 'Ask the dealer to demonstrate stop-and-go behavior safely.', 'gauge'],
-      ['Lane-centering assistance', 'Adds steering support to help keep the vehicle near the center of a detected lane. It still needs an attentive driver.', 'Try it on a clearly marked road and learn its alerts and limits.', 'route']
+      ['Lane-centering assistance', 'Adds steering support to help keep the vehicle near the center of a detected lane. It still needs an attentive driver.', 'Try it on a clearly marked road and learn its alerts and limits.', 'route'],
+      ['Side-mirror blind-spot warning', 'A light in the side mirror warns when the system detects a vehicle in the adjacent lane. It may flash or chime when you signal. This is different from a live blind-spot camera view.', 'Locate the indicator in both mirrors and ask how the alert behaves. Keep checking mirrors and over your shoulder.', 'triangle-alert']
     ]
   },
   {
